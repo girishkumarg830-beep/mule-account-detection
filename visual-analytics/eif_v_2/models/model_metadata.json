@@ -1,0 +1,30 @@
+{
+  "model": "EIF",
+  "version": "v5",
+  "raw_feature_dim": 6,
+  "expanded_feature_dim": 12,
+  "threshold": 0.3373278331763149,
+  "threshold_direction": "lte",
+  "raw_features": [
+    "velocity_score",
+    "burst_score",
+    "suspicious_neighbor_count",
+    "ja3_reuse_count",
+    "device_reuse_count",
+    "ip_reuse_count"
+  ],
+  "expanded_features": [
+    "velocity",
+    "burst",
+    "neighbors",
+    "ja3",
+    "device",
+    "ip",
+    "infra_risk",
+    "velocity_burst",
+    "neighbor_velocity",
+    "device_ip",
+    "ja3_weighted",
+    "burst_neighbor"
+  ]
+}
